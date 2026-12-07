@@ -31,4 +31,12 @@ global.chrome = {
       removeListener: jest.fn(),
     },
   },
+  downloads: {
+    cancel: jest.fn(),
+    erase: jest.fn(),
+    onCreated: {
+      addListener: jest.fn(),
+      removeListener: jest.fn(),
+    },
+  },
 } as unknown as typeof chrome;
